@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+header {
+  background-color: #d3d3d3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1200px;
+  padding: 20px;
+}
+.buscar-mascotas {
+  width: 600px;
+  height: 30px;
+}
+.iniciar-sesion {
+  background-color: #1e90ff;
+  color: white;
+  height: 35px;
+  width: 120px;
+  box-shadow: 3px 3px 15px -6px #000000;
+}
+main {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+  width: 1200px;
+}
+
+.tarjeta {
+  padding: 20px 10px;
+  border: 2px solid black;
+  margin-bottom: 20px;
+}
+.tarjeta p {
+  margin-bottom: 10px;
+}
+
+.cursiva {
+  font-style: italic;
+}
+.tarjeta-derecha {
+  padding: 20px;
+  border: 2px solid black;
+}
+
+.me-gusta {
+  background-color: #ffffcc;
+  border-radius: 5px;
+  height: 30px;
+  width: 100px;
+  box-shadow: 3px 3px 15px -6px #000000;
+}
+.agregar-definicion {
+  background-color: #008000;
+  margin-top: 10px;
+  color: white;
+  height: 35px;
+  width: 200px;
+  box-shadow: 3px 3px 15px -6px #000000;
+}
